@@ -1,0 +1,84 @@
+Query: return policy
+Answer: Customers can return products within 30 days of delivery for a full refund, provided the item is unused and in original packaging.
+Feedback: y
+--------------------------------------------------
+Query: customer policy
+Answer: Customers can return products within 30 days of delivery for a full refund, provided the item is unused and in original packaging.
+Feedback: n
+--------------------------------------------------
+Query: receive damage product
+Answer: Please report damaged items within 48 hours of delivery with photos for a replacement or refund.
+Feedback: y
+--------------------------------------------------
+Query: ship internationy
+Answer: Currently, we only ship within India.
+Feedback: y
+--------------------------------------------------
+Query: COD available
+Answer: Yes, cash on delivery is available for eligible pin codes.
+Feedback: shiping charges
+--------------------------------------------------
+Query: shipping cgarges
+Answer: Shipping is free for orders above ₹499. Orders below this amount incur a small shipping fee.
+Feedback: y
+--------------------------------------------------
+Query: payment fails
+Answer: If payment fails but money is deducted, it will be automatically refunded within 3 to 5 business days.
+Feedback: 
+--------------------------------------------------
+Query: exchange product
+Answer: Yes, exchanges are allowed within 30 days for eligible products.
+Feedback: y
+--------------------------------------------------
+Query: i want warrently of product for one yr
+Answer: Customers can return products within 30 days of delivery for a full refund, provided the item is unused and in original packaging.
+Feedback: n
+--------------------------------------------------
+Query: I want warranty for 1 year
+Answer: Warranty depends on the product and manufacturer terms mentioned on the product page.
+Feedback: y
+--------------------------------------------------
+Query: Do you sell laptops
+Answer: Yes, bulk purchase discounts are available for select products.
+Feedback: y
+--------------------------------------------------
+Query: Do you sell laptops
+Answer: Yes, bulk purchase discounts are available for select products.
+Feedback: do you support cash on delivery?
+--------------------------------------------------
+Query: Do you support cash on delivery?
+Answer: Yes, cash on delivery is available for eligible pin codes.
+Feedback: can i return my product after delivery?
+--------------------------------------------------
+Query: Can I return my product after delivery?
+Answer: Used products are not eligible for return unless they are defective.
+Feedback: y
+--------------------------------------------------
+Query: How many days for delivery?
+Answer: Standard shipping typically takes 5 to 7 business days depending on the delivery location.
+Feedback: y
+--------------------------------------------------
+Query: I want warranty for 1 year
+Answer: Warranty depends on the product and manufacturer terms mentioned on the product page.
+Feedback: y
+--------------------------------------------------
+Query: Where is your office located?
+Answer: Once your order is shipped, you will receive a tracking link via email and SMS.
+Feedback: do you sell laptops?
+--------------------------------------------------
+Query: Do you sell laptops?
+Answer: Yes, bulk purchase discounts are available for select products.
+Feedback: y
+--------------------------------------------------
+Query: i want to change address
+Answer: Address changes are possible only before the order is shipped.
+Feedback: y
+--------------------------------------------------
+Query: cod available hai ky
+Answer: Yes, cash on delivery is available for eligible pin codes.
+Feedback: y
+--------------------------------------------------
+Query: warranty for product
+Answer: Warranty depends on the product and manufacturer terms mentioned on the product page.
+Feedback: y
+--------------------------------------------------
